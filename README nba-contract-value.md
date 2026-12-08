@@ -2,7 +2,9 @@
 
 Which NBA players are overpaid, which are underpaid, and which front offices spend their cap most efficiently? This model estimates each player's market value from on-court production and compares it with their actual 2026-27 salary, using live data that updates every time it runs.
 
-![Contract value chart](contract_value.png)
+
+<img width="2250" height="1125" alt="contract_value" src="https://github.com/user-attachments/assets/acf44f32-f1a1-479d-9590-6377f3f0885f" />
+
 
 ## Results (2026-27 season)
 
